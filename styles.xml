@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.RealGoods" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:navigationBarColor">@color/rg_white</item>
+        <item name="android:statusBarColor">@color/rg_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">@color/rg_blue</item>
+    </style>
+</resources>
